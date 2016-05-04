@@ -1,0 +1,1 @@
+All documentation and examples should be provided in the repository in a manner that is obvious to fetch using Git. Therefore, this project will not have documentation, examples, or history on a wiki.
